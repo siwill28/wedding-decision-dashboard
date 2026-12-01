@@ -1,0 +1,28 @@
+name: checks
+
+# Runs on every push and pull request, and once a week so a quiet repo still gets checked.
+# GitHub emails the repo owner when a run fails.
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: '17 15 * * 1'
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Unit tests
+        run: npm test
+      - name: Private-string scan
+        env:
+          # Optional repository secret: private words, one per line.
+          PRIVATE_STRINGS: ${{ secrets.PRIVATE_STRINGS }}
+        run: node scripts/scan-private.js
