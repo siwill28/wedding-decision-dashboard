@@ -1,0 +1,4 @@
+#!/bin/sh
+# Runs before every commit. Blocks the commit if staged files contain private strings.
+# One-time setup after cloning:  git config core.hooksPath .githooks
+node scripts/scan-private.js --staged
