@@ -1,0 +1,14 @@
+# Private word list for the scan. Never commit.
+private-strings.local.txt
+
+# Secrets and local settings
+.env
+.env.*
+config.local.js
+.clasp.json
+.clasprc.json
+
+# Tooling
+node_modules/
+*.log
+.DS_Store
