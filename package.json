@@ -1,0 +1,11 @@
+{
+  "name": "wedding-decision-dashboard",
+  "version": "0.1.0",
+  "description": "A small dashboard that shows the shared rows of a private planning sheet, with a hard separation between private and shared data.",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "scan": "node scripts/scan-private.js"
+  },
+  "engines": { "node": ">=20" }
+}

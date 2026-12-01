@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "updatedAt": "2026-01-01T12:00:00.000Z",
+  "rows": [
+    { "id": "T01", "lane": "Ceremony", "task": "Confirm the guest count", "owner": "Sam and Alex", "due": "Jan 4", "status": "Waiting on someone", "note": "Fake demo data." },
+    { "id": "T02", "lane": "Ceremony", "task": "Choose the lunch spot", "owner": "Sam and Alex", "due": "Jan 7", "status": "Not started", "note": "" },
+    { "id": "T03", "lane": "Travel", "task": "Book the car to the venue", "owner": "Jordan", "due": "Jan 11", "status": "In progress", "note": "Quotes are in." },
+    { "id": "T04", "lane": "Ceremony", "task": "Photographer booked", "owner": "Alex", "due": "", "status": "Done", "note": "" }
+  ]
+}
